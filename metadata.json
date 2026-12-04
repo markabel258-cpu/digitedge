@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix DigitEdge",
+  "description": "Real-time Deriv last-digit Over/Under pattern analyzer powered by live WebSocket tick data and AI signal synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
